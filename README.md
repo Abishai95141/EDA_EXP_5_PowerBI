@@ -1,3 +1,4 @@
+<img width="748" height="495" alt="Screenshot 2027-01-02 at 12 17 45 AM" src="https://github.com/user-attachments/assets/368dee91-a97c-4d57-b035-bdba015349f7" />
 # Lab Experiment 5: Time Series Analysis for Sales Data using Power BI
 
 ### NAME : Abishai K C
@@ -178,7 +179,8 @@ Finally, identify at least three meaningful business insights from the analysis.
 
 ## Expected Output :
 
-<img width="1213" height="663" alt="image" src="https://github.com/user-attachments/assets/e82e2e9b-76e8-4aa1-a200-978ca7d70408" />
+<img width="740" height="488" alt="Screenshot 2027-01-02 at 12 18 27 AM" src="https://github.com/user-attachments/assets/4ed52554-8b4c-4445-83a2-256666cfb993" />
+
 
 
 ## Result :
