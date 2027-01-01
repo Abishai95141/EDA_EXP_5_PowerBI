@@ -1,4 +1,3 @@
-<img width="748" height="495" alt="Screenshot 2027-01-02 at 12 17 45 AM" src="https://github.com/user-attachments/assets/368dee91-a97c-4d57-b035-bdba015349f7" />
 # Lab Experiment 5: Time Series Analysis for Sales Data using Power BI
 
 ### NAME : Abishai K C
